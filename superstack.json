@@ -1,19 +1,19 @@
 {
-    "version": "0.0.11",
+    "version": "0.0.12",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/siliconwitchery/superstack-cli/releases/download/v0.0.11/superstack_0.0.11_windows_amd64.zip",
+            "url": "https://github.com/siliconwitchery/superstack-cli/releases/download/v0.0.12/superstack_0.0.12_windows_amd64.zip",
             "bin": [
                 "superstack.exe"
             ],
-            "hash": "7ff9e006074d2e1ce625f023b16277f5016f877e97ade9b5fd024879da51fe1a"
+            "hash": "6caf26196d99e0dfc43ec79e90e4a75bfacac104580a1275fba2873b2d264275"
         },
         "arm64": {
-            "url": "https://github.com/siliconwitchery/superstack-cli/releases/download/v0.0.11/superstack_0.0.11_windows_arm64.zip",
+            "url": "https://github.com/siliconwitchery/superstack-cli/releases/download/v0.0.12/superstack_0.0.12_windows_arm64.zip",
             "bin": [
                 "superstack.exe"
             ],
-            "hash": "25039889dea59c5f422ac52f2ce3c1aa7dab24d33a6c8a44681eca9147a3a1cc"
+            "hash": "3ef34cdc9239c7a072df25abf1a6a91a87eff5757dd8fcff4311899df44bf30d"
         }
     },
     "homepage": "https://github.com/siliconwitchery/superstack-cli",
